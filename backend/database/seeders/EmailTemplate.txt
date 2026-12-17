@@ -1,0 +1,3437 @@
+INSERT INTO email_templates (
+    id,
+    churches_id,
+    ref_no,
+    name,
+    status,
+    is_manual_create,
+    apply_module,
+    template_content,
+    created_user_id,
+    created_at,
+    updated_at
+) VALUES
+(
+    1,
+    NULL,
+    'ETMPL 003',
+    'Contribution Link',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;background: #accee1;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="95%">
+				<tbody>
+					<tr>
+						<td align="center" style="color: #333333; font-size: 16px;font-family: sans-serif;padding: 12px 20px;font-weight:bold; ">Contribution Link</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:center; ">
+			<p style="font-family: sans-serif; margin: 0px 0px 10px; font-size: 18px; line-height: 30px; color: rgb(51, 51, 51); font-weight: normal; width: auto; text-align: left;">Hi&nbsp;[[PARENT_NAME]]&nbsp;</p>
+
+			<p style="font-family: sans-serif; margin: 0px 0px 10px; font-size: 18px; line-height: 30px; color: rgb(51, 51, 51); font-weight: normal; width: auto; text-align: left;">&nbsp;</p>
+
+			<p style="margin: 0px 0px 10px; font-size: 14px; text-align: left;">Thank you for selecting yes to making a voluntary contribution.</p>
+
+			<p style="margin: 0px 0px 10px; font-size: 14px; text-align: left;">Please click on the &quot;Make Contribution &quot; link below in order to make your contribution.<br />
+			For validation purposes you will be asked to provide your email address once again.&nbsp;</p>
+
+			<p style="margin: 0px 0px 10px; font-size: 14px; text-align: left;">Thank you.</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN -->
+		<tr>
+			<td style="padding: 0 20px 20px;"><!-- Button : BEGIN -->
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;">
+				<tbody>
+					<tr>
+						<td class="button-td button-td-primary" style="background: #91b9b2;"><a class="button-a button-a-primary" href="[[INVOICE_PAYMENT_LINK]]" style="background: #91b9b2; border: 4px double #ffffff; font-family: sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 13px 25px; color: #333333; display: block;">Make a Voluntary Contribution</a></td>
+					</tr>
+				</tbody>
+			</table>
+			<!-- Button : END --></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    2,
+    NULL,
+    'ETMPL 006',
+    'Non-Catholic School Confirmation',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<style type="text/css">html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;">
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">Dear&nbsp;[[PARENT_FIRSTNAME]]</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We were happy to receive the registration details for [[CHILD_FIRSTNAME]] for [[SACRAMENT_TYPE]] next year.</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We will contact you shortly by email to invite you to a meeting at Holy Redeemer Side Chapel. You will be asked to bring:</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&nbsp; &nbsp; &nbsp;&bull; Baptism cert for [[CHILD_FIRSTNAME]] if you have not already submitted it online</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&nbsp; &nbsp; &nbsp; &bull; [[REGISTRATION_FEES]]&nbsp;euro registration fee</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">The registration fee is higher for schools other than Catholic schools because we have to hire a catechist to prepare your child. &nbsp;The Classes will take place on a weekday afternoon after school. The day of the week and the dates when the catechism classes will take place will be arranged later.&nbsp;</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We will be able to announce the dates for First Confession and First Communion at that stage.</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We look forward to meeting you then</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    3,
+    NULL,
+    'ETMPL 009',
+    'Confirmation of data received in Registration Process',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<style type="text/css">html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;">
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">Dear&nbsp;[[PARENT_FIRSTNAME]]&nbsp;</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">Thank you for registering [[CHILD_FIRSTNAME]] for [[SACRAMENT_TYPE]].</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We will contact you shortly by email to invite you to a&nbsp;meeting in [[MEETING_LOCATION]]. You will be asked to bring:</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&bull; your child&#39;s Baptismal Cert, if you have not already submitted it online</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&bull; [[REGISTRATION_FEES]]&nbsp;euro registration fee</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">If you have any difficulty with either of these, please contact the parish secretary who will be very happy to assist you in any way.</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">At the meeting in&nbsp;[[MEETING_SENTENCE]], we will be able to announce the dates for the Ceremony of Light and Confirmation which will take place in&nbsp;[[MEETING_VENUE]]</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We look forward to seeing you then.</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer (01 286 8413)</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">St. Peter&rsquo;s 01 282 9467</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">St. Fergal&rsquo;s 01 286 0980</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    4,
+    NULL,
+    'ETMPL 119',
+    'Empty Bulk Email',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">&nbsp;A chara,</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN --><!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    5,
+    NULL,
+    'ETMPL 128',
+    'Confirmation of invoice payment with receipt',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<p><!-- Email Header : END --><!-- Hero Image, Flush : BEGIN --></p>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;background: #accee1;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="95%">
+				<tbody>
+					<tr>
+						<td align="center" style="color: #333333; font-size: 16px;font-family: sans-serif;padding: 12px 20px;font-weight:bold; ">Receipt</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<p style="font-family: sans-serif; margin: 0px 0px 10px; font-size: 18px; line-height: 30px; color: rgb(51, 51, 51); font-weight: normal; width: auto; text-align: left;">Dear&nbsp;[[PARENT_FIRST_NAME]]&nbsp;</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">Thank you for your voluntary contribution of [[RECEIPT_AMOUNT]]. Please find attached your receipt for:</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;"><strong>Child Name:</strong> [[CHILD_FIRST_NAME]] [[CHILD_SURNAME]]<br />
+			<strong>Sacrament:</strong> [[SACRAMENT_TYPE]]</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;">Kindest regards,</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;">Parish Secretary<br />
+			Phone: 01-2868413</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN --><!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    6,
+    NULL,
+    'ETMPL 167',
+    'Empty template for create new template (dont edit)',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<p data-end="523" data-start="354">&nbsp;</p>
+
+			<p data-end="523" data-start="354">&nbsp;</p>
+
+			<p data-end="523" data-start="354">&nbsp;</p>
+
+			<p data-end="523" data-start="354">&nbsp;</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN -->
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    7,
+    NULL,
+    'ETMPL 180',
+    'Volunteer help',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">&nbsp;[[PARENT_NAME]] , a chara,</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">Please start the application process for&nbsp;[[STUDENT_FIRST_NAME]] [[STUDENT_SURNAME]]&nbsp;by clicking on the &quot;Apply Now&quot; button below.</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN -->
+		<tr>
+			<td style="padding: 0 20px 20px;"><!-- Button : BEGIN -->
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;">
+				<tbody>
+					<tr>
+						<td class="button-td button-td-primary"><a class="button-a button-a-primary" href="[[EXTERNAL_EMAIL_LINK]]" style="background: #91b9b2; border: 4px double #ffffff; font-family: sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 13px 25px; color: #333333; display: block;">Apply Now</a></td>
+					</tr>
+				</tbody>
+			</table>
+			<!-- Button : END --></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    8,
+    NULL,
+    'ETMPL 172',
+    'Sacramental Programme Registration Email',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 18px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">Dear&nbsp;[[PARENT_FIRSTNAME]].</h1>
+
+			<p data-end="329" data-start="189">We are contacting you in relation to&nbsp;[[STUDENT_FIRST_NAME]]&nbsp;&#39;s baptism cert.</p>
+
+			<p data-end="523" data-start="354">On checking the registration form we noticed an error with&nbsp;[[STUDENT_FIRST_NAME]]&nbsp;&#39;s baptism cert. An incorrect document may have been uploaded instead of a baptism cert, or it was not possible to clearly read the cert.</p>
+
+			<p data-end="523" data-start="354">The baptism certificate confirms that your child was baptised and therefore eligible to receive the sacrament.</p>
+
+			<p data-end="523" data-start="354"><strong>As soon as possible please upload the baptism certificate ensuring it is clear and legible. </strong></p>
+
+			<p data-end="523" data-start="354">You can do this by taking the following steps.</p>
+
+			<p data-end="523" data-start="354">&nbsp;&nbsp;&nbsp;&nbsp;1. Click the Register Now button at the bottom of this email to open the registration form.</p>
+
+			<p data-end="523" data-start="354">&nbsp;&nbsp;&nbsp;&nbsp;2. In this section upload&nbsp;[[STUDENT_FIRST_NAME]]&nbsp;&#39;s baptism cert.</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN -->
+		<tr>
+			<td style="padding: 0 20px 20px;"><!-- Button : BEGIN -->
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;">
+				<tbody>
+					<tr>
+						<td class="button-td button-td-primary"><a class="button-a button-a-primary" href="[[EXTERNAL_EMAIL_LINK]]" style="background: #91b9b2; border: 4px double #ffffff; font-family: sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 13px 25px; color: #333333; display: block;">Register Now</a></td>
+					</tr>
+				</tbody>
+			</table>
+			<!-- Button : END --></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    9,
+    NULL,
+    'ETMPL 173',
+    'Sacramental Programme Registration Email',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<p style="margin: 0 0 10px 0;font-size: 13px;">Dear Parent/Guardian,</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">There is still an issue with the document that you uploaded.</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">Please upload an image of [[STUDENT_FIRST_NAME]]&rsquo;s baptism certificate again.</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">To re-upload the correct baptism documentation, please follow these steps:</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">1. Click the &ldquo;Register Now&rdquo; button below.</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">2. In this section upload [[STUDENT_FIRST_NAME]]&rsquo;s baptism cert.</p>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN -->
+		<tr>
+			<td style="padding: 0 20px 20px;"><!-- Button : BEGIN -->
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;">
+				<tbody>
+					<tr>
+						<td class="button-td button-td-primary"><a class="button-a button-a-primary" href="[[EXTERNAL_EMAIL_LINK]]" style="background: #91b9b2; border: 4px double #ffffff; font-family: sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 13px 25px; color: #333333; display: block;">Register Now</a></td>
+					</tr>
+				</tbody>
+			</table>
+			<!-- Button : END --></td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    11,
+    NULL,
+    'ETMPL 183',
+    'Supporting the Sacramental Programme',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<style type="text/css">html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;">
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<p style="font-family: sans-serif; margin: 0px 0px 10px; font-size: 18px; line-height: 30px; color: rgb(51, 51, 51); font-weight: normal; width: auto; text-align: left;">Dear&nbsp;[[PARENT_FIRST_NAME]]&nbsp;[[PARENT_SURNAME]]&nbsp;</p>
+
+			<p style="margin: 0px 0px 10px; font-size: 14px; text-align: left;">We note that you have not yet made the contribution towards the Sacramental Programme. We would be very grateful if you could let us know if you are having difficulty and we would be very happy to assist you. The suggested contribution is [[CONTRIBUTION_AMOUNT]] euro.</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer (01 286 8413)</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">St. Peter&rsquo;s 01 282 9467</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">St. Fergal&rsquo;s 01 286 0980</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    12,
+    NULL,
+    'ETMPL 184',
+    'Confirmation of data received in Registration Process',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<style type="text/css">html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;">
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">Dear Parents/Guardians,</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">Thank you for registering [[CHILD_FIRSTNAME]] for [[SACRAMENT_TYPE]].</p>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">We will contact you shortly by email to invite you to a meeting.&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer (01 286 8413)</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">St. Peter&rsquo;s 01 282 9467</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">St. Fergal&rsquo;s 01 286 0980</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    13,
+    NULL,
+    'ETMPL 185',
+    'Baptism Certificate Upload Received',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<style type="text/css">html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;">
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<p style="margin: 0 0 10px 0;font-size: 13px;">Dear [[PARENT_FIRST_NAME]],</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;">[[MOTHER_FIRST_NAME]],&nbsp;[[MOTHER_SURNAME]]//</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">Thank you for uploading the baptism certificate for [[STUDENT_FIRST_NAME]].</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">We have received your document and will review it shortly.</p>
+
+			<p style="margin: 0 0 10px 0;font-size: 13px;text-align: justify;">If anything further is required, we will contact you by email.</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer (01 286 8413)</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">St. Peter&rsquo;s 01 282 9467</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">St. Fergal&rsquo;s 01 286 0980</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+),
+(
+    14,
+    NULL,
+    'ETMPL 186',
+    'Teacher - Student list',
+    'active',
+    0,
+    NULL,
+    '<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="x-apple-disable-message-reformatting">
+	<title>[[COPYRIGT_NAME]]</title>
+	<!-- Web Font / @font-face : BEGIN --><!-- NOTE: If web fonts are not required, lines 10 - 27 can be safely removed. --><!-- Desktop Outlook chokes on web font references and defaults to Times New Roman, so we force a safe fallback font. --><!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]--><!-- All other clients get the webfont reference; some will render the font and others will silently fail to the fallbacks. More on that here: http://stylecampaign.com/blog/2015/02/webfont-support-in-email/ --><!--[if !mso]><!--><!-- insert web font reference, eg: <link href=''https://fonts.googleapis.com/css?family=Roboto:400,700'' rel=''stylesheet'' type=''text/css''> --><!--<![endif]--><!-- Web Font / @font-face : END --><!-- CSS Reset : BEGIN -->
+	<style type="text/css">/* What it does: Remove spaces around the email design added by some email clients. */
+        /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* What it does: Centers email on Android 4.4 */
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        /* What it does: Fixes webkit padding issue. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+
+        /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+        a {
+            text-decoration: none;
+        }
+
+        /* What it does: Uses a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        /* What it does: A work-around for email clients meddling in triggered links. */
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+        .im {
+            color: inherit !important;
+        }
+
+        /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+        .a6S {
+           display: none !important;
+           opacity: 0.01 !important;
+		}
+		/* If the above doesn''t work, add a .g-img class to any image in question. */
+		img.g-img + div {
+		   display: none !important;
+		}
+
+        /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport size you''d like to fix */
+
+
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+	</style>
+	<!-- What it does: Makes background images in 72ppi Outlook render at correct size. --><!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]--><!-- CSS Reset : END --><!-- Progressive Enhancements : BEGIN -->
+	<style type="text/css">/* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #dfcc9d !important;
+	        border-color: #baa97e !important;
+	    }
+
+        /* Media Queries */
+        @media screen and (max-width: 600px) {
+
+            .email-container {
+                width: 100% !important;
+                margin: auto !important;				
+            }
+
+            /* What it does: Forces table cells into full-width rows. */
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            /* And center justify these ones. */
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            /* What it does: Adjust typography on small screens to improve readability */
+            .email-container p {
+                font-size: 17px !important;
+            }
+        }
+	</style>
+	<!-- Progressive Enhancements : END -->
+	<style type="text/css">
+	</style>
+	<style type="text/css">
+	</style>
+</head>
+<body data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1138.0" data-new-gr-c-s-loaded="14.1138.0" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #ececec;" width="100%">
+<center style="width: 100%; background-color: #ececec;"><!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #e2e9e5;">
+    <tr>
+    <td>
+    <![endif]--><!-- Visually Hidden Preheader Text : BEGIN -->
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&nbsp;</div>
+<!-- Visually Hidden Preheader Text : END --><!-- Preview Text Spacing Hack : BEGIN -->
+
+<div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;</div>
+<!-- Preview Text Spacing Hack : END --><!-- Email Body : BEGIN -->
+
+<table align="center" bgcolor="#ffffff" border="0" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="email-container" role="presentation" style="border-collapse:collapse;" width="600"><!-- Email Header : BEGIN -->
+	<tbody>
+		<tr>
+			<td style="padding: 20px 15px; text-align: center;background: #35374f;"><img alt="alt_text" border="0" height="70" src="https://acumensoftwares.com/img/svbep.png" style="font-family: sans-serif; font-size: 15px; line-height: 15px;" width="200" /></td>
+		</tr>
+		<!-- Email Header : END --><!-- Hero Image, Flush : BEGIN -->
+		<tr>
+			<td style="padding: 15px;font-family: sans-serif;line-height: 20px;font-size: 13px;color:#4b4b4b;text-align:left; ">
+			<h1 style="font-family: sans-serif;margin: 0 0 10px; font-size: 13px; line-height: 30px; color: #333333; font-weight: normal;width:auto;">&nbsp;A chara,</h1>
+
+			<p style="margin: 0 0 20px;font-size: 13px;">&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding: 10px 0px;">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: auto;" width="100%">
+				<tbody>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Kindest regards,</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Parish Secretary</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 12px;font-family: sans-serif;padding: 4px 15px;">Holy Redeemer Parish Office</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday , Wednesday to Friday 9.30am &ndash; 1.00pm by phone</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Monday, Wednesday to Friday 9.30am &ndash; 11am open to the public</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;"><a href="mailto:office@holyredeemerbray.ie">office@holyredeemerbray.ie</a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;">Phone: 01-2868413</td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 15px;color: #993399;">Visit the parish website <a href="www.brayandenniskerry.com" style="color: #993399;" target="_blank"><u>www.brayandenniskerry.com</u></a></td>
+					</tr>
+					<tr>
+						<td align="left" style="font-size: 10px;font-family: sans-serif;padding: 4px 12px;">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<!-- Clear Spacer : BEGIN --><!-- 1 Column Text : END -->
+	</tbody>
+</table>
+<!-- Email Body : END --><!-- Email Footer : BEGIN -->
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="margin: auto;" width="600">
+	<tbody>
+		<tr>
+			<td style="padding: 4px;font-family: sans-serif;font-size: 13px;line-height: 15px;text-align: center;color: #aaaaaa;background: #ffffff;border-top: 1px solid #dedede;"><br />
+			&copy; [[COPY_YEAR]] [[COPYRIGT_NAME]]<br />
+			&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+<!-- Email Footer : END --><!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]--></center>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></body>
+</html>',
+    1,
+    NOW(),
+    NOW()
+);
